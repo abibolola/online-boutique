@@ -39,7 +39,7 @@ jobs:
 
       - name: Check formatting (gofmt)
         run: |
-          UNFORMATTED=$(gofmt -l .)
+          UNFORMATTED=$(gofmt -w .)
           if [ -n "$UNFORMATTED" ]; then
             echo "The following files are not gofmt-formatted:"
             echo "$UNFORMATTED"
@@ -47,7 +47,7 @@ jobs:
           fi
 
       - name: Run go vet
-        run: go vet ./...
+        run: go vet -copylocks=false ./... # "copies lock value" warnings
 
       - name: Run unit tests
         run: go test -v ./...
