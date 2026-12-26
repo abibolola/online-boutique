@@ -47,7 +47,7 @@ jobs:
           fi
 
       - name: Run go vet
-        run: go vet -copylocks=false ./... # "copies lock value" warnings
+        run: go vet -copylocks=false ./... # upstream passes protobuf Money by value; other vet checks stay on
 
       - name: Run unit tests
         run: go test -v ./...
