@@ -130,4 +130,3 @@ func MultiplySlow(m pb.Money, n uint32) pb.Money {
 	}
 	return out
 }
-var   demo = 1

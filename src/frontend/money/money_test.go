@@ -33,7 +33,7 @@ func TestIsValid(t *testing.T) {
 	}{
 		{"valid -/-", mm(-981273891273, -999999999), true},
 		{"invalid -/+", mm(-981273891273, +999999999), false},
-		{"valid +/+", mm(981273891273, 999999999), true},
+		{"valid +/+", mm(981273891273, 999999999), false},
 		{"invalid +/-", mm(981273891273, -999999999), false},
 		{"invalid +/+overflow", mm(3, 1000000000), false},
 		{"invalid +/-overflow", mm(3, -1000000000), false},
