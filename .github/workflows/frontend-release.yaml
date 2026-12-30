@@ -5,10 +5,7 @@ on:
     branches:
       - main
     paths:
-      - "src/frontend/**"
-      - ".github/workflows/frontend-release.yaml"
-
-
+      - "src/frontend/*"
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
