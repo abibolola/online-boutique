@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - "src/frontend/**"
+      - ".github/workflows/frontend-release.yaml"
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
